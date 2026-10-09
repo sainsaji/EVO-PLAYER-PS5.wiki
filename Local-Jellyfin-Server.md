@@ -19,6 +19,19 @@ Download Jellyfin Server for your system from [jellyfin.org/downloads](https://j
 and install it. It starts automatically and listens on port **8096**.
 
 **Option B: Docker**
+
+Docker runs Jellyfin from a ready-made package called an *image*. The official
+one is **`jellyfin/jellyfin`** on [Docker Hub](https://hub.docker.com/r/jellyfin/jellyfin).
+You do not build anything yourself.
+
+1. Install Docker first: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+   on Windows or Mac, or Docker Engine on Linux. Start it and wait until it says
+   it is running.
+2. Download the image (optional, step 3 does this for you if you skip it):
+   ```
+   docker pull jellyfin/jellyfin:latest
+   ```
+3. Start the server:
 ```
 docker run -d --name jellyfin \
   -p 8096:8096 \
@@ -28,8 +41,14 @@ docker run -d --name jellyfin \
   -v /path/to/your/shows:/media/Shows:ro \
   jellyfin/jellyfin:latest
 ```
-Change the `/path/to/...` parts to real folders on your PC. The `:ro` means
-Jellyfin can read your files but never changes them.
+Change the `/path/to/...` parts to real folders on your PC. On Windows write
+them like `C:/Users/you/Videos/Movies`. The `:ro` means Jellyfin can read your
+files but never changes them.
+
+Check that it is running with `docker ps`; `jellyfin` should be in the list.
+To update later, run `docker pull jellyfin/jellyfin:latest`, then
+`docker rm -f jellyfin` and the `docker run` command again. Your settings are
+kept in the config folder.
 
 ## 2. Organise your files
 
