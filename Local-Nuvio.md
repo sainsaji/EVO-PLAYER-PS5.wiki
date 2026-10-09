@@ -97,8 +97,8 @@ Your addons are kept by EVO and come back the next time you open Nuvio.
   Torrent-only addons need a debrid service in between.
 - **The page is modal.** EVO cannot draw over Nuvio while it is open; use the
   controller's Back button to return.
-- **If you prefer native screens**, EVO's **Addons** provider talks to Stremio
-  addons directly and does not need Nuvio at all.
+- **If you prefer native screens**, EVO's **Stremio Addons** provider talks to
+  Stremio addons directly and does not need Nuvio at all.
 
 ## Troubleshooting
 
