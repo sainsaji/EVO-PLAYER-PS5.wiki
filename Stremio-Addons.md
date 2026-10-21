@@ -44,6 +44,44 @@ Addons with settings (debrid key, quality filter) have a longer address. Set
 them up on the addon's own website from a phone or PC, copy the address it
 gives you, and type that one in EVO.
 
+## Tutorial: a starter setup with two addons
+
+This setup gives you movie lists to browse and a place for the video links.
+It uses two free addons:
+
+| Addon | Job | Address |
+|---|---|---|
+| **Torrentio** | Stream: finds the video links | `https://torrentio.strem.fun/manifest.json` |
+| **Streaming Catalogs** | Catalog: Netflix, Disney+, HBO Max, Prime Video lists | `https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json` |
+
+**Step 1: add Torrentio**
+
+1. In EVO's provider list, go down to **Stremio** and press **X**. With no
+   addons yet, the keyboard opens straight away (titled *Add a Stremio
+   addon*).
+2. Type `https://torrentio.strem.fun/manifest.json`, or open the phone address
+   shown on the keyboard and paste it there.
+3. Choose **DONE**. EVO opens Stremio and shows the **Popular** and
+   **Featured** lists from the built-in Cinemeta.
+
+**Step 2: add Streaming Catalogs**
+
+1. Inside **Stremio**, press **OPTIONS** and choose **Add addon**.
+2. Type or paste
+   `https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json`
+   and choose **DONE**.
+3. You now see tiles for **Netflix**, **Disney+**, **HBO Max**, **Prime Video**
+   and more.
+
+**Step 3: make it play**
+
+The plain Torrentio address above only finds torrents, so movies will not play
+yet: EVO says *"Only torrent links were found"*. Give Torrentio a debrid
+service as shown in the next section (for example a TorBox key), then replace
+plain Torrentio with your own address: **OPTIONS** → **Remove Torrentio**, then
+**OPTIONS** → **Add addon** with the new address. Keep Streaming Catalogs as it
+is.
+
 ## Torrentio: set up debrid first
 
 Torrentio finds torrents, and EVO's player cannot play a torrent. Torrentio
