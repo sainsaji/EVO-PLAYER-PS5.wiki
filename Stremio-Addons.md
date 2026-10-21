@@ -4,6 +4,10 @@ EVO Player can browse and play from **Stremio addons**, the same addons the
 Stremio app uses. EVO does not search for or supply any content. What you can
 watch depends on the addons you add.
 
+**You do not need the Stremio app.** EVO is the player. The **Stremio** card in
+EVO's provider list (called **Stremio Addons** in v0.12.5 and older) is where
+you add addons and watch from them, all inside EVO.
+
 ## How addons work
 
 An addon does one or more of these jobs:
@@ -26,10 +30,15 @@ and Featured lists and episode lists for shows, even if you only add Torrentio.
 1. Get the addon's address. It ends in `manifest.json`, for example
    `https://torrentio.strem.fun/manifest.json`. A `stremio://...` link from an
    addon's website works too.
-2. In EVO open **Stremio Addons**. If it is not set up yet, press **X** on it.
-   Otherwise highlight it and press **OPTIONS**, then **Add Stremio addon**.
-3. Type the address and confirm.
-4. Open **Stremio Addons**. The catalogs of your addons show up as tiles.
+2. In EVO's provider list, highlight **Stremio**:
+   - no addons yet: press **X**;
+   - already has addons: open it and press **OPTIONS** (the button bar says
+     **Add & manage addons**), then choose **Add addon**.
+3. Type the address and confirm. Typing a long address with the controller is
+   slow: the keyboard shows a phone address (for example
+   `192.168.0.12:9780/input`). Open it on your phone and paste the address
+   there instead.
+4. The catalogs of your addons show up as tiles in **Stremio**.
 
 Addons with settings (debrid key, quality filter) have a longer address. Set
 them up on the addon's own website from a phone or PC, copy the address it
@@ -72,8 +81,8 @@ picked. EVO cannot show those yet, so they are left out.
 
 ## Remove an addon
 
-Highlight **Stremio Addons**, press **OPTIONS** and choose **Remove** next to
-the addon.
+In **Stremio**, press **OPTIONS** (**Add & manage addons**) and choose
+**Remove** next to the addon.
 
 ## Nuvio
 
@@ -86,6 +95,7 @@ See [Use Nuvio with EVO Player](Local-Nuvio).
 
 | What you see | What to do |
 |---|---|
+| My addons are gone after restarting EVO | Update EVO Player. v0.12.5 and older could not save the addon list, so it was lost at every restart |
 | Nothing to browse after adding Torrentio | Update EVO Player. Older versions have no built-in Cinemeta, and Torrentio has no catalogs of its own |
 | *"None of your addons gives streams"* | Add a stream addon such as Torrentio (with debrid) or AIOStreams. Catalog and subtitle addons give no video |
 | *"Only torrent links were found"* | Set up debrid in the stream addon (see above) |

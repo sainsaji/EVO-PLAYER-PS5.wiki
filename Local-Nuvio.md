@@ -109,7 +109,7 @@ for setting up Torrentio with debrid.
   Torrent-only addons need a debrid service in between.
 - **The web version is modal.** EVO cannot draw over it while it is open; use
   the controller's Back button to return.
-- **EVO's Stremio Addons provider** also talks to Stremio addons directly, with
+- **EVO's Stremio card** also talks to Stremio addons directly, with
   its own addon list, and does not need Nuvio at all.
 
 ## Troubleshooting
