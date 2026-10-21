@@ -1,8 +1,13 @@
 # Use Nuvio with EVO Player
 
 Nuvio is a Stremio-style app: it shows catalogs of movies and shows from
-*addons* and plays the streams those addons return. EVO Player opens Nuvio's TV
-web app next to its navigation rail and hands the video to EVO's own player.
+*addons* and plays the streams those addons return.
+
+In EVO Player, **Nuvio opens in EVO's own screens** (like Jellyfin), using the
+addons you installed in Nuvio. Nuvio's TV web app is still there as the **web
+version**: highlight Nuvio and press **Triangle**. Use the web version to add
+and remove addons and change Nuvio's settings. (Native screens need an EVO
+Player release newer than v0.12.5; older ones only have the web version.)
 
 EVO does not search for or supply any content. What you can watch depends on
 the addons you add, for example your own library or a service you subscribe to.
@@ -73,20 +78,27 @@ while you watch.
 Nuvio's TV page has no box to type an addon address, so you add it from the
 phone page:
 
-1. Open Nuvio in EVO and go to its addon settings. It shows a link for adding
-   addons from your phone.
+1. Open Nuvio's web version in EVO (Triangle) and go to its addon settings. It
+   shows a link for adding addons from your phone.
 2. On your phone, open the same site with `/?addonsRemote=1` on the end, for
    example `http://192.168.0.20:4173/?addonsRemote=1`.
 3. Paste the addon's `manifest.json` address and save.
 
-Your addons are kept by EVO and come back the next time you open Nuvio.
+Your addons are kept by EVO and come back the next time you open Nuvio. EVO's
+own Nuvio screens pick them up the next time you open Nuvio.
+
+You need a **stream addon** to play anything. Cinemeta and OpenSubtitles, which
+Nuvio starts with, give no video. See
+[Stremio addons in EVO Player](Stremio-Addons) for which addons do what, and
+for setting up Torrentio with debrid.
 
 ## Play something
 
-1. Pick a title from a catalog.
-2. Press **Play** and choose a stream.
-3. EVO takes over: the video plays in EVO's own player with all its controls,
-   audio tracks and subtitles. Press Back to return to Nuvio.
+1. Open **Nuvio** and pick a title from a catalog (or a show → season →
+   episode).
+2. Press **X** and choose a stream.
+3. The video plays in EVO's own player with all its controls, audio tracks and
+   subtitles. Press Back to return.
 
 ## Limits
 
@@ -95,10 +107,10 @@ Your addons are kept by EVO and come back the next time you open Nuvio.
   may be missing. Addons and playback work.
 - **Only streams the player can open are used.** A direct web address works.
   Torrent-only addons need a debrid service in between.
-- **The page is modal.** EVO cannot draw over Nuvio while it is open; use the
-  controller's Back button to return.
-- **If you prefer native screens**, EVO's **Stremio Addons** provider talks to
-  Stremio addons directly and does not need Nuvio at all.
+- **The web version is modal.** EVO cannot draw over it while it is open; use
+  the controller's Back button to return.
+- **EVO's Stremio Addons provider** also talks to Stremio addons directly, with
+  its own addon list, and does not need Nuvio at all.
 
 ## Troubleshooting
 
@@ -106,6 +118,8 @@ Your addons are kept by EVO and come back the next time you open Nuvio.
 |---|---|
 | Blank page or "Could not connect" | The address starts with `http://`, the port is right, and `npm run serve` is still running |
 | Opens on the PC but not on the PS5 | You typed `localhost`. Use the PC's network address. Check the firewall |
+| *"None of your addons gives streams"* | Add a stream addon in the web version. See [Stremio addons](Stremio-Addons) |
+| *"Only torrent links were found"* | Set up debrid in the stream addon. See [Stremio addons](Stremio-Addons) |
 | Press Play and nothing happens | Try the stream again. Some streams cannot be played, so pick another |
 | Addons disappear | Add them again from the phone page and wait a few seconds before closing Nuvio |
 | Hosted site will not load | Use your own copy (Option B) |

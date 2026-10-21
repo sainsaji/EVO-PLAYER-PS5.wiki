@@ -1,0 +1,99 @@
+# Stremio addons in EVO Player
+
+EVO Player can browse and play from **Stremio addons**, the same addons the
+Stremio app uses. EVO does not search for or supply any content. What you can
+watch depends on the addons you add.
+
+## How addons work
+
+An addon does one or more of these jobs:
+
+| Kind | What it gives | Examples |
+|---|---|---|
+| **Catalog** | Lists of movies and shows to browse | Cinemeta, Streaming Catalogs |
+| **Details** | Seasons and episodes of a show | Cinemeta |
+| **Stream** | The video links you play | Torrentio, AIOStreams, your own library addon |
+
+To **browse** you need a catalog. To **play** you need a stream addon, and it
+must give a normal web link (`https://...`), not a torrent.
+
+EVO has **Cinemeta built in**, like the Stremio app. You always have Popular
+and Featured lists and episode lists for shows, even if you only add Torrentio.
+(Needs an EVO Player release newer than v0.12.5.)
+
+## Add an addon
+
+1. Get the addon's address. It ends in `manifest.json`, for example
+   `https://torrentio.strem.fun/manifest.json`. A `stremio://...` link from an
+   addon's website works too.
+2. In EVO open **Stremio Addons**. If it is not set up yet, press **X** on it.
+   Otherwise highlight it and press **OPTIONS**, then **Add Stremio addon**.
+3. Type the address and confirm.
+4. Open **Stremio Addons**. The catalogs of your addons show up as tiles.
+
+Addons with settings (debrid key, quality filter) have a longer address. Set
+them up on the addon's own website from a phone or PC, copy the address it
+gives you, and type that one in EVO.
+
+## Torrentio: set up debrid first
+
+Torrentio finds torrents, and EVO's player cannot play a torrent. Torrentio
+turns them into normal links when you give it a **debrid service** (TorBox,
+Real-Debrid, Premiumize, AllDebrid and others). Debrid services are paid.
+
+1. On a phone or PC open `https://torrentio.strem.fun/configure`.
+2. Under **Debrid provider** pick your service and paste its API key (you find
+   it in your account on the debrid site).
+3. Press **Install**, and copy the link instead of opening it. It looks like
+   `stremio://torrentio.strem.fun/.../manifest.json`.
+4. Add that link in EVO (see above). If you added plain Torrentio before,
+   remove it first: **OPTIONS** → **Remove Torrentio**.
+
+Without debrid, EVO shows: *"Only torrent links were found. Set up a debrid
+service (TorBox, Real-Debrid) in the stream addon."*
+
+## Catalog addons
+
+A catalog addon (for example **Streaming Catalogs**, with Netflix, Disney+,
+HBO Max lists) only gives the lists. Its titles play through your stream addon,
+so add one of those as well. Shows open into seasons and episodes through the
+built-in Cinemeta.
+
+Some catalogs only work with a filter, such as a genre list that needs a genre
+picked. EVO cannot show those yet, so they are left out.
+
+## Play
+
+1. Open a catalog tile, then a movie, or a show → season → episode.
+2. Press **X**. EVO asks every stream addon and, if there are several links,
+   lets you pick one.
+3. The video plays in EVO's player with all its controls, audio tracks and
+   subtitles.
+
+## Remove an addon
+
+Highlight **Stremio Addons**, press **OPTIONS** and choose **Remove** next to
+the addon.
+
+## Nuvio
+
+**Nuvio** in EVO uses the same addon engine, with the addons you installed in
+Nuvio itself. Add or remove them in Nuvio's web version: highlight **Nuvio** and
+press **Triangle**. The next time you open Nuvio in EVO it uses the new list.
+See [Use Nuvio with EVO Player](Local-Nuvio).
+
+## Troubleshooting
+
+| What you see | What to do |
+|---|---|
+| Nothing to browse after adding Torrentio | Update EVO Player. Older versions have no built-in Cinemeta, and Torrentio has no catalogs of its own |
+| *"None of your addons gives streams"* | Add a stream addon such as Torrentio (with debrid) or AIOStreams. Catalog and subtitle addons give no video |
+| *"Only torrent links were found"* | Set up debrid in the stream addon (see above) |
+| A show opens to nothing | Update EVO Player. If it still happens, the catalog uses its own IDs that no addon can give details for |
+| A tile says *"Could not load this addon"* | Check the address you typed. Open it in a browser on your phone: it must show text starting with `{` |
+| A link is found but will not play | Pick another link from the list. Some hosts block players or need a login |
+
+## Staying safe
+
+Only add addons from sources you trust. An addon address with settings in it
+can contain your debrid key. Do not share it.
