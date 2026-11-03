@@ -21,9 +21,11 @@ An addon does one or more of these jobs:
 To **browse** you need a catalog. To **play** you need a stream addon, and it
 must give a normal web link (`https://...`), not a torrent.
 
-EVO has **Cinemeta built in**, like the Stremio app. You always have Popular
-and Featured lists and episode lists for shows, even if you only add Torrentio.
-(Needs an EVO Player release newer than v0.12.5.)
+EVO has **Cinemeta built in**, like the Stremio app. Shows always open into
+seasons and episodes. While none of your addons has lists of its own (for
+example you only added Torrentio), Cinemeta's **Popular** and **Featured**
+lists are shown so there is something to browse; once you add a catalog addon,
+its lists take their place. (Needs an EVO Player release newer than v0.12.5.)
 
 ## Add an addon
 
@@ -71,7 +73,7 @@ It uses two free addons:
    `https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json`
    and choose **DONE**.
 3. You now see tiles for **Netflix**, **Disney+**, **HBO Max**, **Prime Video**
-   and more.
+   and more. They replace the built-in Popular and Featured lists.
 
 **Step 3: make it play**
 
@@ -120,13 +122,14 @@ picked. EVO cannot show those yet, so they are left out.
 ## Remove an addon
 
 In **Stremio**, press **OPTIONS** (**Add & manage addons**) and choose
-**Remove** next to the addon.
+**Remove** followed by the addon's name, for example **Remove Torrentio**.
 
 ## Nuvio
 
 **Nuvio** in EVO uses the same addon engine, with the addons you installed in
-Nuvio itself. Add or remove them in Nuvio's web version: highlight **Nuvio** and
-press **Triangle**. The next time you open Nuvio in EVO it uses the new list.
+Nuvio itself. Add or remove them with **OPTIONS** on **Nuvio** (**Add addon**,
+**Remove addon**), or in Nuvio's web version (highlight **Nuvio** and press
+**Triangle**).
 See [Use Nuvio with EVO Player](Local-Nuvio).
 
 ## Troubleshooting

@@ -48,7 +48,7 @@ The same screens also add **FTP** servers.
 
    | Message | What to check |
    |---|---|
-   | No answer from the server | The address, that the server is on, and that both are on the same network |
+   | No answer from *address* | The address, that the server is on, and that both are on the same network |
    | Login refused | The user name and password (on Windows, the account must have a password) |
    | Share not found | The share name in the address |
 
@@ -73,6 +73,9 @@ Highlight a card and press **OPTIONS**:
 - **Open** the server.
 - **Edit Server**: change the address or login. On an SMB server this tests the
   login again and reopens the share list with your earlier choices.
+- **Cover Art** (next release after v0.13.0): on or off for this server. When on,
+  files show a poster from `poster.jpg`, `folder.jpg` or a picture with the
+  video's name in the same folder.
 - **Remove Server**: asks you to confirm. **TRIANGLE** opens the same question
   directly.
 
@@ -84,8 +87,9 @@ Highlight a card and press **OPTIONS**:
   Recent list.
 - A slow Wi-Fi link can stutter on high-bitrate files. A cable, or the
   **Network buffer** setting (it controls how far ahead streams load), helps.
-- **Not in the beta yet:** posters and cover art for files on a share (the plain
-  folder icon is shown), and finding servers automatically (you type the address).
+- **Not in the beta yet:** finding servers automatically (you type the address).
+  Cover art for files on a share comes in the next release after v0.13.0 (see
+  **Cover Art** above); v0.13.0 shows plain icons.
 
 ---
 

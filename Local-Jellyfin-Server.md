@@ -76,9 +76,9 @@ Shows/
    container (for example `/media/Movies`).
 4. Let the first scan finish. Posters appear as it goes.
 
-Tip: choose a short password you can type on a controller, or turn on
-**Quick Connect** (Dashboard > General) so you can sign in on the PS5 with a
-6-digit code instead.
+Tip: leave **Quick Connect** on (Dashboard > General). EVO then signs you in
+with a 6-digit code that you approve on your phone, so you never type a
+password with the controller.
 
 ## 4. Let the PS5 reach the server
 
@@ -93,16 +93,20 @@ Tip: choose a short password you can type on a controller, or turn on
 
 ## 5. Connect EVO Player
 
-1. On EVO's home screen open **Jellyfin**.
-2. Open its options and choose **Find server on network**. If EVO finds your
-   server, pick it.
+1. On EVO's home screen open **PROVIDERS**, then highlight **Jellyfin** and
+   press **OPTIONS**.
+2. Choose **Find server on network**. If EVO finds your server, pick it.
 3. If it does not find it, choose **Set server address** and type the full
    address, including `http://`:
    ```
    http://192.168.0.20:8096
    ```
-4. Choose **Sign in** and enter your user name and password, or use
-   **Quick Connect** and type the 6-digit code.
+4. Press **OPTIONS** again and choose **Sign in**. EVO shows a 6-digit
+   **Quick Connect** code. On your phone or PC, open Jellyfin, go to
+   **Settings > Quick Connect** and type that code; EVO signs in by itself.
+   To use a password instead, press **Square** (**USE PASSWORD**). EVO fills
+   in the first user name the server lists, then asks for the password. If
+   Quick Connect is off on the server, EVO goes straight to the password.
 5. Open the library. Your movies and shows appear with posters. For a series
    pick a season, then an episode. If a title has several versions (for example
    4K and 1080p), EVO lets you choose which one to play.
@@ -117,7 +121,8 @@ EVO remembers where you stopped. When you open the title again it offers
 | "Could not connect" | The address and port are right, it starts with `http://`, and the firewall allows port 8096 |
 | Opens on the PC but not on the PS5 | You typed `localhost`. Use the PC's network address instead. Check both are on the same network |
 | Server is not found automatically | Type the address by hand (step 5.3) |
-| Wrong password | Sign in again from the Jellyfin options. EVO replaces the saved login |
+| No Quick Connect code appears | Quick Connect is off on the server (Dashboard > General). Sign in with the password |
+| Wrong password | Highlight Jellyfin, press **OPTIONS** and choose **Sign in as another user**. EVO replaces the saved login |
 | Library is empty | The first scan is still running, or the folder path is wrong. Check **Dashboard > Libraries** |
 | A file will not play | Try another version of the same title, or check the file plays in the Jellyfin web page |
 

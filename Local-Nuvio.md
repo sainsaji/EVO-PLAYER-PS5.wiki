@@ -5,9 +5,9 @@ Nuvio is a Stremio-style app: it shows catalogs of movies and shows from
 
 In EVO Player, **Nuvio opens in EVO's own screens** (like Jellyfin), using the
 addons you installed in Nuvio. Nuvio's TV web app is still there as the **web
-version**: highlight Nuvio and press **Triangle**. Use the web version to add
-and remove addons and change Nuvio's settings. (Native screens need an EVO
-Player release newer than v0.12.5; older ones only have the web version.)
+version**: highlight Nuvio and press **Triangle**. Use the web version to change
+Nuvio's own settings. (Native screens need an EVO Player release newer than
+v0.12.5; older ones only have the web version.)
 
 EVO does not search for or supply any content. What you can watch depends on
 the addons you add, for example your own library or a service you subscribe to.
@@ -23,10 +23,11 @@ You can use the hosted Nuvio site, or run your own copy on a PC at home.
 
 ## Option A: the hosted site
 
-1. On EVO's home screen open **Nuvio**.
-2. Open its options and choose **Set server address**.
+1. On EVO's home screen open **PROVIDERS**, then highlight **Nuvio** and press
+   **OPTIONS**.
+2. Choose **Set server address**.
 3. Type `https://web.nuvioapp.space` and confirm.
-4. Open Nuvio. The site loads beside EVO's rail.
+4. Press **X** on Nuvio to open it in EVO's own screens.
 
 If the hosted site does not load, it may be down. Use Option B instead.
 
@@ -65,8 +66,9 @@ while you watch.
 
 ### 4. Connect EVO Player
 
-1. On EVO's home screen open **Nuvio**.
-2. Open its options and choose **Set server address**.
+1. On EVO's home screen open **PROVIDERS**, then highlight **Nuvio** and press
+   **OPTIONS**.
+2. Choose **Set server address**.
 3. Type the full address, including `http://`:
    ```
    http://192.168.0.20:4173
@@ -75,17 +77,19 @@ while you watch.
 
 ## Add an addon
 
-Nuvio's TV page has no box to type an addon address, so you add it from the
-phone page:
+1. In **PROVIDERS**, highlight **Nuvio** and press **OPTIONS**.
+2. Choose **Add addon** and type the addon's address. It ends in
+   `manifest.json`. Typing a long address with the controller is slow: the
+   keyboard shows a phone address, so open it on your phone and paste the
+   address there instead.
+3. The addon is saved to your Nuvio profile, so the web version sees it too.
 
-1. Open Nuvio's web version in EVO (Triangle) and go to its addon settings. It
-   shows a link for adding addons from your phone.
-2. On your phone, open the same site with `/?addonsRemote=1` on the end, for
-   example `http://192.168.0.20:4173/?addonsRemote=1`.
-3. Paste the addon's `manifest.json` address and save.
+To take one off, choose **Remove addon** in the same menu, then the addon.
 
-Your addons are kept by EVO and come back the next time you open Nuvio. EVO's
-own Nuvio screens pick them up the next time you open Nuvio.
+You can still add addons in Nuvio's web version (Triangle) or from its phone
+page (the site's address with `/?addonsRemote=1` on the end). EVO's own Nuvio
+screens pick them up the next time you open Nuvio. (Adding addons inside EVO
+needs v0.13.0 or newer.)
 
 You need a **stream addon** to play anything. Cinemeta and OpenSubtitles, which
 Nuvio starts with, give no video. See
@@ -121,7 +125,7 @@ for setting up Torrentio with debrid.
 | *"None of your addons gives streams"* | Add a stream addon in the web version. See [Stremio addons](Stremio-Addons) |
 | *"Only torrent links were found"* | Set up debrid in the stream addon. See [Stremio addons](Stremio-Addons) |
 | Press Play and nothing happens | Try the stream again. Some streams cannot be played, so pick another |
-| Addons disappear | Add them again from the phone page and wait a few seconds before closing Nuvio |
+| Addons disappear | Add them again with **OPTIONS** → **Add addon** |
 | Hosted site will not load | Use your own copy (Option B) |
 
 ## Staying safe
