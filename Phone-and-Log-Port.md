@@ -61,3 +61,7 @@ Open an issue at
 [github.com/sainsaji/EVO-PLAYER-PS5/issues](https://github.com/sainsaji/EVO-PLAYER-PS5/issues)
 and include the port number you tried, what the settings panel said, and what you did.
 If you can, attach `evo.log` from the USB stick.
+
+You can also attach EVO's report: **Settings → System & Diagnostics → Report a
+problem** saves it to the USB stick or opens a link on your phone. If EVO crashed,
+use **Report the last run** right after you start EVO again.

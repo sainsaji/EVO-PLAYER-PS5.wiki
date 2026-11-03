@@ -100,3 +100,7 @@ and include:
 
 If you can, attach `evo.log` from the USB stick. EVO's log does not contain your
 passwords.
+
+You can also attach EVO's report: **Settings → System & Diagnostics → Report a
+problem** saves it to the USB stick or opens a link on your phone. If EVO crashed,
+use **Report the last run** right after you start EVO again.
