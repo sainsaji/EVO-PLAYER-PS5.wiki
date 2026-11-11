@@ -40,6 +40,10 @@ the latest problems in plain words:
 
 ![The live log, Now tab](images/diag-log-now.png)
 
+The line under the cards shows memory: **App memory** is EVO's pool for its own small
+allocations, **Video buffers** is what video frames and large buffers use right now, and
+**UI GPU pool** is EVO's menus and text (not the video).
+
 **What happened** tells the run as a story: each video you played, how long, and whether
 it had problems.
 
