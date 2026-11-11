@@ -11,4 +11,6 @@ Welcome to the EVO-PLAYER-PS5 wiki!
 - [Subtitles](Subtitles) - automatic `.srt` files, the subtitle menu, load a subtitle from any folder, and how they look
 - [Play a YouTube link (beta)](Play-a-YouTube-Link) - paste a link on the console or your phone and EVO plays the whole video, up to 1080p60
 - [Cast YouTube from your phone (beta)](Cast-YouTube-from-Your-Phone) - pick EVO in the YouTube app's cast list and watch in EVO's own player
+- [Stereo to 4.0 surround (beta)](Stereo-to-4.0-Surround) - spread stereo sound over four speakers, and play in-movie phone calls on the controller speaker
+- [Diagnostics and reporting problems](Diagnostics-and-Reporting-Problems) - the info panel, the live log on your phone or PC, and sending a report after a problem or crash
 - [Change the phone & log port (beta)](Phone-and-Log-Port) - pick the port for the phone keyboard link and live log, and what EVO does when it is busy
