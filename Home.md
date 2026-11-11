@@ -9,4 +9,6 @@ Welcome to the EVO-PLAYER-PS5 wiki!
 - [Watch from a Windows or Samba share, SMB (beta)](SMB-Network-Shares) - add a PC or NAS share, test the login and choose which shares to show
 - [Play from an NTFS USB drive (beta)](NTFS-USB-Drives) - use a drive formatted on Windows without reformatting it
 - [Subtitles](Subtitles) - automatic `.srt` files, the subtitle menu, load a subtitle from any folder, and how they look
+- [Play a YouTube link (beta)](Play-a-YouTube-Link) - paste a link on the console or your phone and EVO plays the whole video, up to 1080p60
+- [Cast YouTube from your phone (beta)](Cast-YouTube-from-Your-Phone) - pick EVO in the YouTube app's cast list and watch in EVO's own player
 - [Change the phone & log port (beta)](Phone-and-Log-Port) - pick the port for the phone keyboard link and live log, and what EVO does when it is busy
