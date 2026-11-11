@@ -2,6 +2,8 @@ Welcome to the EVO-PLAYER-PS5 wiki!
 
 ## Guides
 
+- [Settings](Settings) - every setting, section by section, with what it does
+- [Use your phone as a remote (beta)](Phone-Remote) - play, pause, seek and move around EVO from your phone's browser
 - [Set up a local Jellyfin server](Local-Jellyfin-Server) - run Jellyfin on your PC and watch it in EVO Player
 - [Set up a local Emby server](Local-Emby-Server) - run Emby on your PC and watch it in EVO Player
 - [Use Nuvio with EVO Player](Local-Nuvio) - use the hosted Nuvio site or run your own copy
