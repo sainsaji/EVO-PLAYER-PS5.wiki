@@ -6,6 +6,7 @@ Welcome to the EVO-PLAYER-PS5 wiki!
 - [Use your phone as a remote (beta)](Phone-Remote) - play, pause, seek and move around EVO from your phone's browser
 - [Set up a local Jellyfin server](Local-Jellyfin-Server) - run Jellyfin on your PC and watch it in EVO Player
 - [Set up a local Emby server](Local-Emby-Server) - run Emby on your PC and watch it in EVO Player
+- [Set up a local Plex server](Local-Plex-Server) - run Plex Media Server on your PC and watch it in EVO Player
 - [Use Nuvio with EVO Player](Local-Nuvio) - use the hosted Nuvio site or run your own copy
 - [Stremio addons in EVO Player](Stremio-Addons) - add Torrentio, catalog addons and debrid, and fix "nothing shows up"
 - [Watch from a Windows or Samba share, SMB (beta)](SMB-Network-Shares) - add a PC or NAS share, test the login and choose which shares to show
